@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { goto } from '$app/navigation';
   import type { ModuleCategories } from '../utils/moduleParser.js';
   import { selectedCategory, selectedSubcategory, selectedSubsubcategory } from '../stores/modules.js';
   
@@ -57,9 +58,16 @@ const selectCategory = (category: string | null, subcategory: string | null = nu
     try { localStorage.setItem('theme', isDark ? 'dark' : 'light'); } catch {}
   }
 
-  function doLogout() {
-    if (typeof window !== 'undefined') {
-      window.location.href = '/logout';
+  async function doLogout() {
+    try {
+      // Usar goto de SvelteKit para navegación programática
+      // Esto asegura que SvelteKit maneje correctamente el routing
+      await goto('/logout');
+    } catch (error) {
+      // Fallback: si goto falla, usar window.location como respaldo
+      if (typeof window !== 'undefined') {
+        window.location.href = '/logout';
+      }
     }
   }
 </script>
