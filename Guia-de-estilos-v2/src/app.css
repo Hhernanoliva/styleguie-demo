@@ -1,0 +1,234 @@
+@import 'tailwindcss';
+
+/* Variables CSS para Material Design - Estilo Documentación */
+:root {
+  /* Colores primarios ICBC */
+  --color-primary: #c4161c;
+  --color-primary-hover: #a01319;
+  --color-primary-light: #e8434a;
+  
+  /* Colores para documentación */
+  --color-doc-bg: #fafafa;
+  --color-doc-sidebar: #ffffff;
+  --color-doc-border: #e5e7eb;
+  --color-doc-text: #111827;
+  --color-doc-text-secondary: #6b7280;
+  --color-doc-text-muted: #9ca3af;
+  
+  /* Colores de estado */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+  
+  /* Colores neutros */
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+  
+  /* Espaciado basado en grid de 8dp */
+  --spacing-xs: 0.25rem;  /* 4px */
+  --spacing-sm: 0.5rem;   /* 8px */
+  --spacing-md: 1rem;     /* 16px */
+  --spacing-lg: 1.5rem;   /* 24px */
+  --spacing-xl: 2rem;     /* 32px */
+  --spacing-2xl: 3rem;    /* 48px */
+  
+  /* Tipografía para documentación */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace;
+  
+  /* Tamaños de fuente */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+  
+  /* Sombras Material Design */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  
+  /* Radios de borde */
+  --radius-sm: 0.25rem;   /* 4px */
+  --radius: 0.375rem;     /* 6px */
+  --radius-md: 0.5rem;    /* 8px */
+  --radius-lg: 0.75rem;   /* 12px */
+  --radius-xl: 1rem;      /* 16px */
+  
+  /* Transiciones */
+  --transition-fast: 150ms ease-out;
+  --transition-base: 200ms ease-out;
+  --transition-slow: 300ms ease-out;
+}
+
+/* Dark mode (sistema) o clase .dark en html/body) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-doc-bg: #0b0f14;
+    --color-doc-sidebar: #0f141a;
+    --color-doc-border: #1f2937;
+    --color-doc-text: #e5e7eb;
+    --color-doc-text-secondary: #9ca3af;
+    --color-doc-text-muted: #6b7280;
+  }
+}
+
+.dark {
+  --color-doc-bg: #0b0f14;
+  --color-doc-sidebar: #0f141a;
+  --color-doc-border: #1f2937;
+  --color-doc-text: #e5e7eb;
+  --color-doc-text-secondary: #9ca3af;
+  --color-doc-text-muted: #6b7280;
+}
+
+/* Mapear utilidades comunes a variables en modo oscuro para componentes existentes */
+.dark [data-theme-root] .bg-white { background-color: var(--color-doc-sidebar) !important; }
+.dark [data-theme-root] .bg-gray-50 { background-color: color-mix(in oklab, var(--color-doc-bg) 94%, white 6%) !important; }
+.dark [data-theme-root] .border-gray-200 { border-color: var(--color-doc-border) !important; }
+.dark [data-theme-root] .border-gray-100 { border-color: color-mix(in oklab, var(--color-doc-border) 70%, white 30%) !important; }
+.dark [data-theme-root] .text-gray-900 { color: var(--color-doc-text) !important; }
+.dark [data-theme-root] .text-gray-700 { color: var(--color-doc-text) !important; }
+.dark [data-theme-root] .text-gray-600 { color: var(--color-doc-text-secondary) !important; }
+.dark [data-theme-root] .text-gray-500 { color: var(--color-doc-text-muted) !important; }
+
+/* Estilos base para documentación */
+html {
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  tab-size: 4;
+}
+
+[data-theme-root] {
+  margin: 0;
+  line-height: inherit;
+  background-color: var(--color-doc-bg);
+  color: var(--color-doc-text);
+  font-size: var(--text-base);
+}
+
+/* Componentes base eliminados (btn, card, chip) por no usarse */
+
+/* Reglas doc-* eliminadas por no usarse en componentes actuales */
+
+/* Código y preformateado */
+pre, code {
+  font-family: var(--font-mono);
+}
+
+pre {
+  @apply bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+code {
+  @apply bg-gray-100 text-gray-800 px-1.5 py-0.5 rounded text-sm;
+}
+
+pre code {
+  @apply bg-transparent text-gray-100 p-0;
+}
+
+/* Utilidades personalizadas */
+.text-balance {
+  text-wrap: balance;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.4s ease-out;
+}
+
+.animate-slide-down {
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scrollbar personalizado */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gray-300);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gray-400);
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .doc-sidebar {
+    display: none;
+  }
+}
+
+/* Print styles */
+@media print {
+  .doc-sidebar,
+  .doc-nav-item,
+  button {
+    display: none !important;
+  }
+  
+  .doc-content {
+    margin: 0;
+    box-shadow: none;
+  }
+}

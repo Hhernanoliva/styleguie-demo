@@ -1,0 +1,33 @@
+LEGALES
+
+si termina en CUIT 30709447846. es el legal nuevo
+a la etiqueta td del hay que agregarle class="Texto_Legales" y revisar que este en los estilos de la pieza definida la clase.
+que el font-size del legal sea 13px y el line-height: 15px
+
+
+
+
+
+LOGOS
+
+ICBC ROJO
+logo_ICBC_b
+ftp://itechla-ftp@sftp.icommarketing.com/minisites/ICBC/logos/logo_ICBC_b.png
+
+ICBC ROJO EXCLUSIVE BANKING
+https://d343t93odde9ul.cloudfront.net/minisites/ICBC/logos/header/firma_icbc_exclusive.png
+
+
+
+
+CG | ROJAS
+EB | NEGRAS
+PB | NEGRAS
+ST | NARANJAS
+
+
+
+TEMPLATES:
+
+ICBC SUELDOS
+https://icbc-info.icommarketing.com/cliente_piezas_ver.aspx?Y2xpZW50ZT0xMDA0JmNhbXBhbmE9MTM2NzImcGllemE9MTY3ODMzMA2

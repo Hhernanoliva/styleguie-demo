@@ -1,0 +1,194 @@
+<style type="text/css">
+    <!--
+    /* ESTILOS PARA OUTLOOK */
+    body,
+    table,
+    td,
+    a {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+    }
+
+    table,
+    td {
+        mso-table-lspace: 0pt;
+        mso-table-rspace: 0pt;
+    }
+
+    table {
+        table-layout: fixed;
+        margin: 0 auto;
+        border: none;
+    }
+
+    table table {
+        table-layout: auto;
+        margin: 0 auto;
+        border: none;
+    }
+
+    img {
+        -ms-interpolation-mode: bicubic;
+    }
+
+    /* RESET DE ESTILOS */
+    img {
+        border: 0;
+        height: auto;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+    }
+
+    table {
+        border-collapse: collapse !important;
+    }
+
+    body {
+        height: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+    }
+
+    div {
+        font-size: 0px;
+    }
+
+    /* iOS LINKS AZULES HEREDAN COLORES DEL HTML */
+    a[x-apple-data-detectors] {
+        color: inherit !important;
+        text-decoration: none !important;
+        font-size: inherit !important;
+        font-family: inherit !important;
+        font-weight: inherit !important;
+        line-height: inherit !important;
+    }
+
+    .IconoRedes {
+        max-width: 28px !important;
+        width: 28px !important;
+    }
+
+    .m-show {
+        display: none !important;
+        max-height: none !important;
+        overflow: hidden !important;
+    }
+
+    .PosicionFoot {
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+    }
+
+    /* MEDIA QUERIES */
+    .mobile-hide {
+        display: block !important;
+        width: 100% !important;
+        max-width: 300px !important;
+    }
+
+    .Alinear_Modulo {
+        text-align: left;
+    }
+
+    @media screen and (max-width: 600px) {
+        .ahorroCenter {
+            width: 265px !important;
+        }
+
+        .IconoRedes {
+            max-width: 20px !important;
+            width: 20px !important;
+        }
+
+        .mobile-hide {
+            display: none !important;
+            width: 0% !important;
+            max-width: 0px !important;
+        }
+
+        .mobile-height {
+            height: 140px !important;
+        }
+
+        .img-max {
+            width: 100% !important;
+            max-width: 100% !important;
+            height: auto !important;
+        }
+
+        .img-max-product {
+            width: 50% !important;
+            max-width: 50% !important;
+            height: auto !important;
+        }
+
+        .img-max-Logo {
+            width: 85% !important;
+            max-width: 85% !important;
+            height: auto !important;
+        }
+
+        .max-width {
+            max-width: 100% !important;
+        }
+
+        .mobile-wrapper {
+            width: 85% !important;
+            max-width: 85% !important;
+        }
+
+        .mobile-wrapper-caja_02 {
+            width: 65% !important;
+            max-width: 65% !important;
+        }
+
+        .mobile-padding {
+            padding-left: 5% !important;
+            padding-right: 5% !important;
+        }
+
+        .MaxWidthLineaProd {
+            max-width: 265px;
+        }
+
+        .m-show {
+            display: inline-block !important;
+            max-height: none !important;
+            overflow: visible !important;
+        }
+
+        .PosicionFoot {
+            padding-left: 35px !important;
+            padding-right: 35px !important;
+        }
+
+        .top {
+            display: table-header-group !important;
+            width: 100% !important;
+        }
+
+        .bottom {
+            display: table-footer-group !important;
+            width: 100% !important;
+        }
+
+        .Alinear_Modulo {
+            text-align: center !important;
+        }
+
+        .Texto_Legales {
+            font-size: 16px !important;
+            line-height: 18px !important;
+        }
+    }
+
+    /* SOLUCIÓN DE CENTRADO EN ANDROID */
+    div[style*='margin: 16px 0;'] {
+        margin: 0 !important;
+    }
+    -->
+</style>
+
+
